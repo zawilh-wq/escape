@@ -8,4 +8,4 @@ The whole film is one file, `index.html`. Every frame is drawn as it plays and t
 
 - Parts of the character rig and the outline drawing are adapted from [bide](https://github.com/ChetasLua/bide) by ChetasLua, under the MIT License. The full licence notice is kept inside `index.html`.
 - Photographs, textures and smoke are CC0 assets from Poly Haven, ambientCG and Kenney.
-- Made with Claude.
+
